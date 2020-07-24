@@ -1,0 +1,12 @@
++----------------------------------------------------------------------+
+| Workflow Service                                                     |
++============================================+=========================+
+| *Responsibilities*                         | *Collaborators*         |
++--------------------------------------------+-------------------------+
+| Execute Workflow based on parameters       | * `Static Website`_     |
++--------------------------------------------+ * `Task Service`_       |
+| Provide Workflow status                    |                         |
++--------------------------------------------+-------------------------+
+
+.. _Static Website: CRC-Static-Website
+.. _Task Service: CRC-Task-Service

@@ -1,0 +1,17 @@
++-----------------------------------------------------------------------+
+| Execution Service                                                     |
++=============================================+=========================+
+| *Responsibilities*                          | *Collaborators*         |
++---------------------------------------------+-------------------------+
+| Create Kubernetes Jobs to execute the tasks | * `Proxy Service`_      |
+|                                             | * `Uploader Runner`_    |
+|                                             | * `Downloader Runner`_  |
+|                                             | * `APBS Runner`_        |
+|                                             | * `PDB2PQR Runner`_     |
++---------------------------------------------+-------------------------+
+
+.. _Proxy Service: CRC-Proxy-Service
+.. _Uploader Runner: CRC-Uploader-Runner
+.. _Downloader Runner: CRC-Downloader-Runner
+.. _APBS Runner: CRC-APBS-Runner
+.. _PDB2PQR Runner: CRC-PDB2PQR-Runner

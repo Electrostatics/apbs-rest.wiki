@@ -1,123 +1,92 @@
-+----------------------------------------------------------------------+
-| `Static Website`_                                                    |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Provide frontend for user interaction      | * ID Generator Service  |
-+--------------------------------------------+ * Autofill Form Service |
-| Orchestrate calls to each microservice     | * Storage Service       |
-|                                            | * Workflow Service      |
-|                                            | * Task Service          |
-+--------------------------------------------+-------------------------+
+`Static Website`_
 
-+----------------------------------------------------------------------+
-| ID Generator Service                                                 |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Provide Unique ID                          | * Static Website        |
-+--------------------------------------------+-------------------------+
+.. include:: CRC-Static-Website.rest
+   :start-line: 0
+   :end-line: 11
 
-+----------------------------------------------------------------------+
-| Autofill Form Service                                                |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Provide default form values                | * Static Website        |
-+--------------------------------------------+-------------------------+
+`ID Generator Service`_
 
-+------------------------------------------------------------------------+
-| Storage Service                                                        |
-+==============================================+=========================+
-| *Responsibilities*                           | *Collaborators*         |
-+----------------------------------------------+-------------------------+
-| Store input files uploaded by the User       | * Static Website        |
-+----------------------------------------------+ * Uploader Runner       |
-| Store output files for retrieval by the User | * Downloader Runner     |
-+----------------------------------------------+-------------------------+
+.. include:: CRC-UID-Service.rest
+   :start-line: 0
+   :end-line: 7
 
-+----------------------------------------------------------------------+
-| Workflow Service                                                     |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Execute Workflow based on parameters       | * Static Website        |
-+--------------------------------------------+ * Task Service          |
-| Provide Workflow status                    |                         |
-+--------------------------------------------+-------------------------+
+`Autofill Form Service`_
 
-+----------------------------------------------------------------------+
-| Task Service                                                         |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Accept Tasks to execute                    | * Static Website        |
-+--------------------------------------------+ * Proxy Service         |
-| Provide Task Status                        | * Workflow Service      |
-+--------------------------------------------+-------------------------+
+.. include:: CRC-Autofill-Service.rest
+   :start-line: 0
+   :end-line: 7
 
-+----------------------------------------------------------------------+
-| Proxy Service                                                        |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Enqueue Tasks                              | * Task Service          |
-+--------------------------------------------+ * Execution Service     |
-| Provide Task Status                        |                         |
-+--------------------------------------------+-------------------------+
+`Storage Service`_
 
-+-----------------------------------------------------------------------+
-| Execution Service                                                     |
-+=============================================+=========================+
-| *Responsibilities*                          | *Collaborators*         |
-+---------------------------------------------+-------------------------+
-| Create Kubernetes Jobs to execute the tasks | * Proxy Service         |
-|                                             | * Uploader Runner       |
-|                                             | * Downloader Runner     |
-|                                             | * APBS Runner           |
-|                                             | * PDB2PQR Runner        |
-+---------------------------------------------+-------------------------+
+.. include:: CRC-Storage-Service.rest
+   :start-line: 0
+   :end-line: 9
 
-+----------------------------------------------------------------------+
-| Uploader Runner                                                      |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Upload files during a run                  | * Storage Service       |
-|                                            | * Execution Service     |
-+--------------------------------------------+-------------------------+
+`Workflow Service`_
 
-+----------------------------------------------------------------------+
-| Downloader Runner                                                    |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Download files during a run                | * Storage Service       |
-|                                            | * Execution Service     |
-+--------------------------------------------+-------------------------+
+.. include:: CRC-Workflow-Service.rest
+   :start-line: 0
+   :end-line: 9
 
-+----------------------------------------------------------------------+
-| APBS Runner                                                          |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Execute APBS during a run                  | * Execution Service     |
-+--------------------------------------------+-------------------------+
+`Task Service`_
 
-+----------------------------------------------------------------------+
-| PDB2PQR Runner                                                       |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Execute PDB2PQR during a run               | * Execution Service     |
-+--------------------------------------------+-------------------------+
+.. include:: CRC-Task-Service.rest
+   :start-line: 0
+   :end-line: 9
 
-+----------------------------------------------------------------------+
-| Visualization Service                                                |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-|                                            |                         |
-+--------------------------------------------+-------------------------+
+`Proxy Service`_
+
+.. include:: CRC-Proxy-Service.rest
+   :start-line: 0
+   :end-line: 9
+
+`Execution Service`_
+
+.. include:: CRC-Execution-Service.rest
+   :start-line: 0
+   :end-line: 11
+
+`Uploader Runner`_
+
+.. include:: CRC-Uploader-Runner.rest
+   :start-line: 0
+   :end-line: 8
+
+`Downloader Runner`_
+
+.. include:: CRC-Downloader-Runner.rest
+   :start-line: 0
+   :end-line: 8
+
+`APBS Runner`_
+
+.. include:: CRC-APBS-Runner.rest
+   :start-line: 0
+   :end-line: 7
+
+`PDB2PQR Runner`_
+
+.. include:: CRC-PDB2PQR-Runner.rest
+   :start-line: 0
+   :end-line: 7
+
+`Visualization Service`_
+
+.. include:: CRC-Visualization-Service.rest
+   :start-line: 0
+   :end-line: 7
+
 
 .. _Static Website: CRC-Static-Website
+.. _ID Generator Service: CRC-UID-Service
+.. _Autofill Form Service: CRC-Autofill-Service
+.. _Storage Service: CRC-Storage-Service
+.. _Workflow Service: CRC-Workflow-Service
+.. _Task Service: CRC-Task-Service
+.. _Proxy Service: CRC-Proxy-Service
+.. _Execution Service: CRC-Execution-Service
+.. _Uploader Runner: CRC-Uploader-Runner
+.. _Downloader Runner: CRC-Downloader-Runner
+.. _APBS Runner: CRC-APBS-Runner
+.. _PDB2PQR Runner: CRC-PDB2PQR-Runner
+.. _Visualization Service: CRC-Visualization-Service

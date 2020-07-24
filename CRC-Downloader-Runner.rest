@@ -1,0 +1,11 @@
++----------------------------------------------------------------------+
+| Downloader Runner                                                    |
++============================================+=========================+
+| *Responsibilities*                         | *Collaborators*         |
++--------------------------------------------+-------------------------+
+| Download files during a run                | * `Storage Service`_    |
+|                                            | * `Execution Service`_  |
++--------------------------------------------+-------------------------+
+
+.. _Storage Service: CRC-Storage-Service
+.. _Execution Service: CRC-Execution-Service

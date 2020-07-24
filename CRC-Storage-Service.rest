@@ -1,0 +1,13 @@
++------------------------------------------------------------------------+
+| Storage Service                                                        |
++==============================================+=========================+
+| *Responsibilities*                           | *Collaborators*         |
++----------------------------------------------+-------------------------+
+| Store input files uploaded by the User       | * `Static Website`_     |
++----------------------------------------------+ * `Uploader Runner`_    |
+| Store output files for retrieval by the User | * `Downloader Runner`_  |
++----------------------------------------------+-------------------------+
+
+.. _Static Website: CRC-Static-Website
+.. _Uploader Runner: CRC-Uploader-Runner
+.. _Downloader Runner: CRC-Downloader-Runner

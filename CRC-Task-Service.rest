@@ -1,0 +1,13 @@
++----------------------------------------------------------------------+
+| Task Service                                                         |
++============================================+=========================+
+| *Responsibilities*                         | *Collaborators*         |
++--------------------------------------------+-------------------------+
+| Accept Tasks to execute                    | * `Static Website`_     |
++--------------------------------------------+ * `Proxy Service`_      |
+| Provide Task Status                        | * `Workflow Service`_   |
++--------------------------------------------+-------------------------+
+
+.. _Static Website: CRC-Static-Website
+.. _Workflow Service: CRC-Workflow-Service
+.. _Proxy Service: CRC-Proxy-Service

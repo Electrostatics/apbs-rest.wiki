@@ -1,0 +1,17 @@
++-------------------------------------------------------------------------+
+| Static Website                                                          |
++============================================+============================+
+| *Responsibilities*                         | *Collaborators*            |
++--------------------------------------------+----------------------------+
+| Provide frontend for user interaction      | * `ID Generator Service`_  |
++--------------------------------------------+ * `Autofill Form Service`_ |
+| Orchestrate calls to each microservice     | * `Storage Service`_       |
+|                                            | * `Workflow Service`_      |
+|                                            | * `Task Service`_          |
++--------------------------------------------+----------------------------+
+
+.. _ID Generator Service: CRC-UID-Service
+.. _Autofill Form Service: CRC-Autofill-Service
+.. _Storage Service: CRC-Storage-Service
+.. _Workflow Service: CRC-Workflow-Service
+.. _Task Service: CRC-Task-Service
