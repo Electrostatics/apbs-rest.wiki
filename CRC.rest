@@ -120,4 +120,4 @@
 |                                            |                         |
 +--------------------------------------------+-------------------------+
 
-.. _Static Website: CRC-Static-Website.rst
+.. _Static Website: CRC-Static-Website
