@@ -1,9 +1,58 @@
 +----------------------------------------------------------------------+
 | ID Generator Service                                                 |
-+============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
 +--------------------------------------------+-------------------------+
+| Responsibilities                           | Collaborators           |
++============================================+=========================+
 | Provide Unique ID                          | * `Static Website`_     |
 +--------------------------------------------+-------------------------+
+
+ID Generator Service
+====================
+
++---------------------------------------+------------------------------------------+
+| Requirement / Constraint / Assumption | Details                                  |
++=======================================+==========================================+
+| Note                                  | Quick information to keep in mind        |
++---------------------------------------+------------------------------------------+
+| Assumption                            | Precondition that this class is based on |
++---------------------------------------+------------------------------------------+
+| Need                                  | Something that may need to happen in     |
+|                                       | the future but is not known now          |
++---------------------------------------+------------------------------------------+
+
+Responsibility: Provide Unique ID
+---------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Generate a 10 character alpha-numeric unique id for use as a job identifier.
+
+In the future, this id will be registered with the system to prevent id
+spoofing.  This will probably require collaboration with the Storage Service.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
 
 .. _Static Website: CRC-Static-Website

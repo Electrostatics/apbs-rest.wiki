@@ -1,9 +1,89 @@
 +----------------------------------------------------------------------+
 | Autofill Form Service                                                |
++--------------------------------------------+-------------------------+
+| Responsibilities                           | Collaborators           |
 +============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
 | Provide default form values                | * `Static Website`_     |
++--------------------------------------------+ * Storage Service       |
+| Validate the files uploaded for a job      |                         |
 +--------------------------------------------+-------------------------+
+
+Autofill Form Service
+=====================
+
++---------------------------------------+------------------------------------------+
+| Requirement / Constraint / Assumption | Details                                  |
++=======================================+==========================================+
+| Note                                  | Quick information to keep in mind        |
++---------------------------------------+------------------------------------------+
+| Assumption                            | Precondition that this class is based on |
++---------------------------------------+------------------------------------------+
+| Need                                  | Something that may need to happen in     |
+|                                       | the future but is not known now          |
++---------------------------------------+------------------------------------------+
+
+Responsibility: Provide default form values
+-------------------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Provide default values for a job, based on the type of job.  Some jobs
+have inputs provided by other jobs and those inputs could be examined for
+providing job configuration.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
+Responsibility: Validate the files uploaded for a job
+-----------------------------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Validate the file extensions for a job based on the files expected for that job.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
 
 .. _Static Website: CRC-Static-Website
