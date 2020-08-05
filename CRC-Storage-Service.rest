@@ -1,12 +1,126 @@
-+------------------------------------------------------------------------+
-| Storage Service                                                        |
-+==============================================+=========================+
-| *Responsibilities*                           | *Collaborators*         |
-+----------------------------------------------+-------------------------+
-| Store input files uploaded by the User       | * `Static Website`_     |
-+----------------------------------------------+ * `Uploader Runner`_    |
-| Store output files for retrieval by the User | * `Downloader Runner`_  |
-+----------------------------------------------+-------------------------+
++--------------------------------------------------------------------------------+
+| Storage Service                                                                |
++----------------------------------------------+---------------------------------+
+| Responsibilities                             | Collaborators                   |
++==============================================+=================================+
+| Store job files                              | * `Static Website`_             |
++----------------------------------------------+ * `Uploader Runner`_            |
+| Allow retrieval of stored job files          | * `Downloader Runner`_          |
++----------------------------------------------+ * Autofill Form Service         |
+| Allow deleting stored job files              | * *FUTURE* ID Generator Service |
++----------------------------------------------+---------------------------------+
+
+Storage Service
+===============
+
++---------------------------------------+------------------------------------------+
+| Requirement / Constraint / Assumption | Details                                  |
++=======================================+==========================================+
+| Note                                  | Quick information to keep in mind        |
++---------------------------------------+------------------------------------------+
+| Assumption                            | Precondition that this class is based on |
++---------------------------------------+------------------------------------------+
+| Need                                  | Something that may need to happen in     |
+|                                       | the future but is not known now          |
++---------------------------------------+------------------------------------------+
+
+Responsibility: Store job files
+-------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Store a job's input and output files based on a Unique ID and file name.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
+Responsibility: Allow retrieval of stored job files
+---------------------------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Retrieve a job's input or output files based on the Unique ID and file name.
+
+Retrieve all of the job's input and output files based on the Unique ID in a
+file container.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
+Responsibility: Allow deleting stored job files
+-----------------------------------------------
+
++---------------+--------------------------------------------------------+
+| Documentation | Include:                                               |
+|               |                                                        |
+|               | What needs to be done                                  |
+|               |                                                        |
+|               | Short descriptions of or links to:                     |
+|               |                                                        |
+|               | 1. Diagrams                                            |
+|               | 2. Technical Details                                   |
+|               | 3. References                                          |
+|               | 4. Assumptions/Constraints                             |
+|               |                                                        |
+|               | NOTE: The way this is implemented (HOW) should be done |
+|               | on another page but can be linked here                 |
++---------------+--------------------------------------------------------+
+
+Delete a job's input or output files based on the Unique ID and file name.
+
+Delete all of the job's input or output files based on the Unique ID.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
 
 .. _Static Website: CRC-Static-Website
 .. _Uploader Runner: CRC-Uploader-Runner
