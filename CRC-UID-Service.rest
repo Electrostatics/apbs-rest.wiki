@@ -1,12 +1,12 @@
-+-------------------------------------------------------------------------+
-| ID Generator Service                                                    |
-+-----------------------------------------+-------------------------------+
-| Responsibilities                        | Collaborators                 |
-+=========================================+===============================+
-| Provide Unique ID                       | * `Static Website`_           |
-+-----------------------------------------+ * *FUTURE* `Storage Service`_ |
-| *FUTURE* Check a Unique ID for validity |                               |
-+-----------------------------------------+-------------------------------+
++-----------------------------------------------------------------------------+
+| ID Generator Service                                                        |
++-------------------------------------------+---------------------------------+
+| Responsibilities                          | Collaborators                   |
++===========================================+=================================+
+| Provide Unique ID                         | * `Static Website`_             |
++-------------------------------------------+ * **FUTURE** `Storage Service`_ |
+| **FUTURE** Check a Unique ID for validity |                                 |
++-------------------------------------------+---------------------------------+
 
 ID Generator Service
 ====================
@@ -44,8 +44,8 @@ Responsibility: Provide Unique ID
 | Percent Complete | 0%   |
 +------------------+------+
 
-Responsibility: *FUTURE* Check a Unique ID for validity
--------------------------------------------------------
+Responsibility: **FUTURE** Check a Unique ID for validity
+---------------------------------------------------------
 
 +---------------+---------------------------------------------------------+
 | Documentation | A Unique ID is valid if it was created by this service. |

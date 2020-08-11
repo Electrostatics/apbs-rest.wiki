@@ -1,14 +1,14 @@
-+--------------------------------------------------------------------------+
-| Storage Service                                                          |
-+-------------------------------------+------------------------------------+
-| Responsibilities                    | Collaborators                      |
-+=====================================+====================================+
-| Store job files                     | * `Static Website`_                |
-+-------------------------------------+ * `Uploader Runner`_               |
-| Allow retrieval of stored job files | * `Downloader Runner`_             |
-+-------------------------------------+ * `Autofill Form Service`_         |
-| Allow deleting stored job files     | * *FUTURE* `ID Generator Service`_ |
-+-------------------------------------+------------------------------------+
++----------------------------------------------------------------------------+
+| Storage Service                                                            |
++-------------------------------------+--------------------------------------+
+| Responsibilities                    | Collaborators                        |
++=====================================+======================================+
+| Store job files                     | * `Static Website`_                  |
++-------------------------------------+ * `Uploader Runner`_                 |
+| Allow retrieval of stored job files | * `Downloader Runner`_               |
++-------------------------------------+ * `Autofill Form Service`_           |
+| Allow deleting stored job files     | * **FUTURE** `ID Generator Service`_ |
++-------------------------------------+--------------------------------------+
 
 Storage Service
 ===============
