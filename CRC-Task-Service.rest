@@ -1,13 +1,80 @@
 +----------------------------------------------------------------------+
 | Task Service                                                         |
++--------------------------------------------+-------------------------+
+| Responsibilities                           | Collaborators           |
 +============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
-+--------------------------------------------+-------------------------+
-| Accept Tasks to execute                    | * `Static Website`_     |
+| Execute a task based on parameters         | * `Static Website`_     |
 +--------------------------------------------+ * `Proxy Service`_      |
-| Provide Task Status                        | * `Workflow Service`_   |
+| Provide task status                        | * `Workflow Service`_   |
 +--------------------------------------------+-------------------------+
+
+Task Service
+============
+
++---------------------------------------+------------------------------------------+
+| Requirement / Constraint / Assumption | Details                                  |
++=======================================+==========================================+
+| Note                                  | Quick information to keep in mind        |
++---------------------------------------+------------------------------------------+
+| Assumption                            | Precondition that this class is based on |
++---------------------------------------+------------------------------------------+
+| Need                                  | Something that may need to happen in     |
+|                                       | the future but is not known now          |
++---------------------------------------+------------------------------------------+
+
+Responsibility: Execute a task based on parameters
+--------------------------------------------------
+
++---------------+--------------------------------------------------------------+
+| Documentation | Accept a task submission and submit the task to the          |
+|               | `Proxy Service`_.  A task will have a job id, type,          |
+|               | parameters, and may have data stored in the                  |
+|               | `Storage Service`_ related to the job id.  A task can        |
+|               | produce output data and logs which will be stored in the     |
+|               | `Storage Service`_ based on the job id.                      |
++---------------+--------------------------------------------------------------+
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
+Responsibility: Provide task status
+-----------------------------------
+
++---------------+--------------------------------------------------------------+
+| Documentation | Include:                                                     |
+|               |                                                              |
+|               | What needs to be done                                        |
+|               |                                                              |
+|               | Short descriptions of or links to:                           |
+|               |                                                              |
+|               | 1. Diagrams                                                  |
+|               | 2. Technical Details                                         |
+|               | 3. References                                                |
+|               | 4. Assumptions/Constraints                                   |
+|               |                                                              |
+|               | NOTE: The way this is implemented (HOW) should be done on    |
+|               | another page but can be linked here                          |
++---------------+--------------------------------------------------------------+
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
+
 
 .. _Static Website: CRC-Static-Website
 .. _Workflow Service: CRC-Workflow-Service
 .. _Proxy Service: CRC-Proxy-Service
+.. _Storage Service: CRC-Storage-Service

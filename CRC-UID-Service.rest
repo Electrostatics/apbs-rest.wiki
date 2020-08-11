@@ -1,12 +1,12 @@
-+----------------------------------------------------------------------------------------+
-| ID Generator Service                                                                   |
-+-----------------------------------------------------------+----------------------------+
-| Responsibilities                                          | Collaborators              |
-+===========================================================+============================+
-| Provide Unique ID                                         | * `Static Website`_        |
-+-----------------------------------------------------------+ * *FUTURE* Storage Service |
-| *FUTURE* Check a Unique ID for validity                   |                            |
-+-----------------------------------------------------------+----------------------------+
++-------------------------------------------------------------------------+
+| ID Generator Service                                                    |
++-----------------------------------------+-------------------------------+
+| Responsibilities                        | Collaborators                 |
++=========================================+===============================+
+| Provide Unique ID                       | * `Static Website`_           |
++-----------------------------------------+ * *FUTURE* `Storage Service`_ |
+| *FUTURE* Check a Unique ID for validity |                               |
++-----------------------------------------+-------------------------------+
 
 ID Generator Service
 ====================
@@ -25,26 +25,14 @@ ID Generator Service
 Responsibility: Provide Unique ID
 ---------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Generate a 10 character alpha-numeric unique id for use as a job identifier.
-
-In the future, this id will be registered with the system to prevent id
-spoofing.  This will probably require collaboration with the Storage Service.
++---------------+--------------------------------------------------------------+
+| Documentation | Generate a 10 character alpha-numeric unique id for use as a |
+|               | job identifier.                                              |
+|               |                                                              |
+|               | In the future, this id will be registered with the system to |
+|               | prevent id spoofing.  This will probably require             |
+|               | collaboration with the `Storage Service`_.                   |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -59,23 +47,9 @@ spoofing.  This will probably require collaboration with the Storage Service.
 Responsibility: *FUTURE* Check a Unique ID for validity
 -------------------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-A Unique ID is valid if it was created by this service.
++---------------+---------------------------------------------------------+
+| Documentation | A Unique ID is valid if it was created by this service. |
++---------------+---------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -89,3 +63,4 @@ A Unique ID is valid if it was created by this service.
 
 
 .. _Static Website: CRC-Static-Website
+.. _Storage Service: CRC-Storage-Service

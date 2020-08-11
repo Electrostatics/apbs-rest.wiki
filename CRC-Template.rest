@@ -23,21 +23,21 @@
 Responsibility: <responsibility>
 --------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
++---------------+--------------------------------------------------------------+
+| Documentation | Include:                                                     |
+|               |                                                              |
+|               | What needs to be done                                        |
+|               |                                                              |
+|               | Short descriptions of or links to:                           |
+|               |                                                              |
+|               | 1. Diagrams                                                  |
+|               | 2. Technical Details                                         |
+|               | 3. References                                                |
+|               | 4. Assumptions/Constraints                                   |
+|               |                                                              |
+|               | NOTE: The way this is implemented (HOW) should be done on    |
+|               | another page but can be linked here                          |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |

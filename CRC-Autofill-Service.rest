@@ -4,7 +4,7 @@
 | Responsibilities                           | Collaborators           |
 +============================================+=========================+
 | Provide default form values                | * `Static Website`_     |
-+--------------------------------------------+ * Storage Service       |
++--------------------------------------------+ * `Storage Service`_    |
 | Validate the files uploaded for a job      |                         |
 +--------------------------------------------+-------------------------+
 
@@ -25,25 +25,11 @@ Autofill Form Service
 Responsibility: Provide default form values
 -------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Provide default values for a job, based on the type of job.  Some jobs
-have inputs provided by other jobs and those inputs could be examined for
-providing job configuration.
++---------------+--------------------------------------------------------------+
+| Documentation | Provide default values for a job, based on the type of job.  |
+|               | Some jobs have inputs provided by other jobs and those       |
+|               | inputs could be examined for providing job configuration.    |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -58,23 +44,10 @@ providing job configuration.
 Responsibility: Validate the files uploaded for a job
 -----------------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Validate the file extensions for a job based on the files expected for that job.
++---------------+--------------------------------------------------------------+
+| Documentation | Validate the file extensions for a job based on the files    |
+|               | expected for that job.                                       |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -87,3 +60,4 @@ Validate the file extensions for a job based on the files expected for that job.
 +------------------+------+
 
 .. _Static Website: CRC-Static-Website
+.. _Storage Service: CRC-Storage-Service

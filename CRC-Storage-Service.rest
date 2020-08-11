@@ -1,14 +1,14 @@
-+--------------------------------------------------------------------------------+
-| Storage Service                                                                |
-+----------------------------------------------+---------------------------------+
-| Responsibilities                             | Collaborators                   |
-+==============================================+=================================+
-| Store job files                              | * `Static Website`_             |
-+----------------------------------------------+ * `Uploader Runner`_            |
-| Allow retrieval of stored job files          | * `Downloader Runner`_          |
-+----------------------------------------------+ * Autofill Form Service         |
-| Allow deleting stored job files              | * *FUTURE* ID Generator Service |
-+----------------------------------------------+---------------------------------+
++--------------------------------------------------------------------------+
+| Storage Service                                                          |
++-------------------------------------+------------------------------------+
+| Responsibilities                    | Collaborators                      |
++=====================================+====================================+
+| Store job files                     | * `Static Website`_                |
++-------------------------------------+ * `Uploader Runner`_               |
+| Allow retrieval of stored job files | * `Downloader Runner`_             |
++-------------------------------------+ * `Autofill Form Service`_         |
+| Allow deleting stored job files     | * *FUTURE* `ID Generator Service`_ |
++-------------------------------------+------------------------------------+
 
 Storage Service
 ===============
@@ -27,23 +27,10 @@ Storage Service
 Responsibility: Store job files
 -------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Store a job's input and output files based on a Unique ID and file name.
++---------------+--------------------------------------------------------------+
+| Documentation | Store a job's input and output files based on a Unique ID    |
+|               | and file name.                                               |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -58,26 +45,13 @@ Store a job's input and output files based on a Unique ID and file name.
 Responsibility: Allow retrieval of stored job files
 ---------------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Retrieve a job's input or output files based on the Unique ID and file name.
-
-Retrieve all of the job's input and output files based on the Unique ID in a
-file container.
++---------------+--------------------------------------------------------------+
+| Documentation | Retrieve a job's input or output files based on the Unique   |
+|               | ID and file name.                                            |
+|               |                                                              |
+|               | Retrieve all of the job's input and output files based on    |
+|               | the Unique ID in a file container.                           |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -92,25 +66,13 @@ file container.
 Responsibility: Allow deleting stored job files
 -----------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-Delete a job's input or output files based on the Unique ID and file name.
-
-Delete all of the job's input or output files based on the Unique ID.
++---------------+--------------------------------------------------------------+
+| Documentation | Delete a job's input or output files based on the Unique ID  |
+|               | and file name.                                               |
+|               |                                                              |
+|               | Delete all of the job's input or output files based on the   |
+|               | Unique ID.                                                   |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -125,3 +87,5 @@ Delete all of the job's input or output files based on the Unique ID.
 .. _Static Website: CRC-Static-Website
 .. _Uploader Runner: CRC-Uploader-Runner
 .. _Downloader Runner: CRC-Downloader-Runner
+.. _Autofill Form Service: CRC-Autofill-Service
+.. _ID Generator Service: CRC-UID-Service

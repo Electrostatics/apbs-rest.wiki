@@ -27,24 +27,10 @@ Static Website
 Responsibility: Provide frontend for user interaction
 -----------------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-No specific design but there was a prior application that was used as a basis
-for this user interface
++---------------+--------------------------------------------------------------+
+| Documentation | No specific design but there was a prior application that    |
+|               | was used as a basis for this user interface                  |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -59,28 +45,17 @@ for this user interface
 Responsibility: Collect user provided information to create a job
 -----------------------------------------------------------------
 
-+---------------+--------------------------------------------------------+
-| Documentation | Include:                                               |
-|               |                                                        |
-|               | What needs to be done                                  |
-|               |                                                        |
-|               | Short descriptions of or links to:                     |
-|               |                                                        |
-|               | 1. Diagrams                                            |
-|               | 2. Technical Details                                   |
-|               | 3. References                                          |
-|               | 4. Assumptions/Constraints                             |
-|               |                                                        |
-|               | NOTE: The way this is implemented (HOW) should be done |
-|               | on another page but can be linked here                 |
-+---------------+--------------------------------------------------------+
-
-A job includes the type of job and any relevant configuration for that type of
-job.  This requires collaboration with the `ID Generator Service`_ and the
-`Autofill Form Service`_ to gather appropriate data for creation of the job.
-There is also collaboration with the `Storage Service`_ to store input files
-and job configuration.  Finally, the job is submitted to the `Workflow Service`_
-and references files in the `Storage Service`_.
++---------------+--------------------------------------------------------------+
+| Documentation | A job includes the type of job and any relevant              |
+|               | configuration for that type of job.  This requires           |
+|               | collaboration with the `ID Generator Service`_ and the       |
+|               | `Autofill Form Service`_ to gather appropriate data for      |
+|               | creation of the job. There is also collaboration with the    |
+|               | `Storage Service`_ to store input files and job              |
+|               | configuration.  Finally, the job is submitted to the         |
+|               | `Workflow Service`_ and references files in the              |
+|               | `Storage Service`_.                                          |
++---------------+--------------------------------------------------------------+
 
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
@@ -91,7 +66,6 @@ and references files in the `Storage Service`_.
 +------------------+------+
 | Percent Complete | 0%   |
 +------------------+------+
-
 
 .. _ID Generator Service: CRC-UID-Service
 .. _Autofill Form Service: CRC-Autofill-Service
