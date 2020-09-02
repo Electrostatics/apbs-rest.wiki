@@ -63,6 +63,9 @@ Responsibility: Provide task status
 |               | another page but can be linked here                          |
 +---------------+--------------------------------------------------------------+
 
+For a task identified by job id and task type, provide the status of the task.
+A task can have a status of pending, running, completed, or failed.
+
 +-----------+--------------------+-----------------+----------------------+-------+
 | Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
 +===========+====================+=================+======================+=======+

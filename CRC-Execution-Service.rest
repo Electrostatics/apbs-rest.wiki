@@ -1,9 +1,9 @@
 +-----------------------------------------------------------------------+
 | Execution Service                                                     |
-+=============================================+=========================+
-| *Responsibilities*                          | *Collaborators*         |
 +---------------------------------------------+-------------------------+
-| Create Kubernetes Jobs to execute the tasks | * `Proxy Service`_      |
+| Responsibilities                            | Collaborators           |
++=============================================+=========================+
+| Accept work from the Proxy Service          | * `Proxy Service`_      |
 |                                             | * `Uploader Runner`_    |
 |                                             | * `Downloader Runner`_  |
 |                                             | * `APBS Runner`_        |

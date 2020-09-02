@@ -1,12 +1,58 @@
 +----------------------------------------------------------------------+
 | Proxy Service                                                        |
++--------------------------------------------+-------------------------+
+| Responsibilities                           | Collaborators           |
 +============================================+=========================+
-| *Responsibilities*                         | *Collaborators*         |
+| Proxy Task actions and requests to an      | * `Task Service`_       |
+| `Execution Service`_                       | * `Execution Service`_  |
 +--------------------------------------------+-------------------------+
-| Enqueue Tasks                              | * `Task Service`_       |
-+--------------------------------------------+ * `Execution Service`_  |
-| Provide Task Status                        |                         |
-+--------------------------------------------+-------------------------+
+
+Proxy Service
+=============
+
++---------------------------------------+------------------------------------------+
+| Requirement / Constraint / Assumption | Details                                  |
++=======================================+==========================================+
+| Note                                  | Quick information to keep in mind        |
++---------------------------------------+------------------------------------------+
+| Assumption                            | Precondition that this class is based on |
++---------------------------------------+------------------------------------------+
+| Need                                  | Something that may need to happen in     |
+|                                       | the future but is not known now          |
++---------------------------------------+------------------------------------------+
+
+Responsibility: Proxy Task actions and requests to an `Execution Service`_
+--------------------------------------------------------------------------
+
++---------------+--------------------------------------------------------------+
+| Documentation | Include:                                                     |
+|               |                                                              |
+|               | What needs to be done                                        |
+|               |                                                              |
+|               | Short descriptions of or links to:                           |
+|               |                                                              |
+|               | 1. Diagrams                                                  |
+|               | 2. Technical Details                                         |
+|               | 3. References                                                |
+|               | 4. Assumptions/Constraints                                   |
+|               |                                                              |
+|               | NOTE: The way this is implemented (HOW) should be done on    |
+|               | another page but can be linked here                          |
++---------------+--------------------------------------------------------------+
+
+Accept task submission from the `Task Service`_ and create the necessary work
+items in the `Execution Service`_.  Interperet task status based on work items
+in the `Execution Service`_.
+
++-----------+--------------------+-----------------+----------------------+-------+
+| Test Name | Pretest Conditions | Test Parameters | Post Test Conditions | Pass? |
++===========+====================+=================+======================+=======+
+|           |                    |                 |                      |       |
++-----------+--------------------+-----------------+----------------------+-------+
+
++------------------+------+
+| Percent Complete | 0%   |
++------------------+------+
 
 .. _Task Service: CRC-Task-Service
 .. _Execution Service: CRC-Execution-Service
